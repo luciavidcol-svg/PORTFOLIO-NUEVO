@@ -1,0 +1,221 @@
+CONTENT = {
+    "CA": {
+        "nav_projects": "Projectes [07]",
+        "nav_manual": "Treball manual",
+        "nav_about": "Sobre mi",
+        "nav_contact": "Contacta'm",
+        "hero_subtitle": "Una recopilació de projectes de disseny de producte que exploren la forma, els materials i la cerca de solucions a diferents necessitats.",
+        "index_label": "01 / ÍNDEX DE PROJECTES",
+        "open_project": "Veure projecte ↗",
+        "close_project": "Tancar projecte ✕",
+        "gallery_label": "Imatges del projecte",
+        "manual_label": "02 / TREBALL MANUAL",
+        "manual_title": "Treball manual.",
+        "manual_text": (
+            "M'agrada explorar i experimentar amb les mans, descobrir nous materials "
+            "i aprendre a utilitzar diferents eines i processos de fabricació. Em motiva "
+            "especialment la part pràctica del disseny, donar forma a les idees i veure "
+            "com es converteixen en objectes reals a través de l'experimentació."
+        ),
+        "about_label": "03 / SOBRE MI",
+        "about_paragraphs": [
+            "Hola, soc la Lucía Vidal Colmenero, estudiant de disseny de producte a la Universitat Elisava. Entenc el disseny com una eina per observar, qüestionar i transformar el nostre entorn.",
+            "M'interessa especialment la seva dimensió humana i social, així com explorar noves possibilitats a través de la investigació, la creativitat i l'experimentació. Busco desenvolupar solucions funcionals que responguin a necessitats reals i aportin valor.",
+            "Gaudeixo del treball manual i de l'experimentació amb materials, combinant tècniques artesanals i eines digitals per donar forma a les idees i materialitzar-les. M'interessa especialment el disseny sostenible i la cerca de noves maneres de fer, apostant per solucions honestes i responsables.",
+            "Vull seguir aprenent i desenvolupant-me en projectes on la creativitat i el rigor tècnic vagin de la mà, contribuint a generar un impacte positiu en les persones i en l'entorn."
+        ],
+        "tools_title": "Eines digitals",
+        "contact_label": "04 / CONTACTE",
+        "contact_title": "Contacta'm.",
+        "contact_subtitle": "Oberta a nous projectes, col·laboracions i oportunitats professionals.",
+        "back_to_top": "INICI ↑",
+    },
+    "ES": {
+        "nav_projects": "Proyectos [07]",
+        "nav_manual": "Trabajo manual",
+        "nav_about": "Sobre mí",
+        "nav_contact": "Contáctame",
+        "hero_subtitle": "Una recopilación de proyectos de diseño de producto que exploran la forma, los materiales y la búsqueda de soluciones a diferentes necesidades.",
+        "index_label": "01 / ÍNDICE DE PROYECTOS",
+        "open_project": "Ver proyecto ↗",
+        "close_project": "Cerrar proyecto ✕",
+        "gallery_label": "Imágenes del proyecto",
+        "manual_label": "02 / TRABAJO MANUAL",
+        "manual_title": "Trabajo manual.",
+        "manual_text": (
+            "Me gusta explorar y experimentar con las manos, descubrir nuevos materiales "
+            "y aprender a utilizar diferentes herramientas y procesos de fabricación. Me motiva "
+            "especialmente la parte práctica del diseño, dar forma a las ideas y ver cómo se "
+            "convierten en objetos reales a través de la experimentación."
+        ),
+        "about_label": "03 / SOBRE MÍ",
+        "about_paragraphs": [
+            "Hola, soy Lucía Vidal Colmenero, estudiante de diseño de producto de la Universidad de Elisava. Entiendo el diseño como una herramienta para observar, cuestionar y transformar nuestro entorno.",
+            "Me interesa especialmente su dimensión humana y social, así como explorar nuevas posibilidades a través de la investigación, la creatividad y la experimentación. Busco desarrollar soluciones funcionales que respondan a necesidades reales y aporten valor.",
+            "Disfruto del trabajo manual y de la experimentación con materiales, combinando técnicas artesanales y herramientas digitales para dar forma a las ideas y materializarlas. Me interesa especialmente el diseño sostenible y la búsqueda de nuevas maneras de hacer, apostando por soluciones honestas y responsables.",
+            "Quiero seguir aprendiendo y desarrollándome en proyectos donde la creatividad y el rigor técnico vayan de la mano, contribuyendo a generar un impacto positivo en las personas y en el entorno."
+        ],
+        "tools_title": "Herramientas digitales",
+        "contact_label": "04 / CONTACTO",
+        "contact_title": "Contáctame.",
+        "contact_subtitle": "Abierta a nuevos proyectos, colaboraciones y oportunidades profesionales.",
+        "back_to_top": "INICIO ↑",
+    },
+    "EN": {
+        "nav_projects": "Projects [07]",
+        "nav_manual": "Hands-on work",
+        "nav_about": "About me",
+        "nav_contact": "Contact me",
+        "hero_subtitle": "A curated collection of product design projects exploring form, materials, and functional solutions to everyday needs.",
+        "index_label": "01 / PROJECT INDEX",
+        "open_project": "View project ↗",
+        "close_project": "Close project ✕",
+        "gallery_label": "Project gallery",
+        "manual_label": "02 / HANDS-ON WORK",
+        "manual_title": "Hands-on work.",
+        "manual_text": (
+            "I enjoy exploring and experimenting with my hands, discovering new materials, "
+            "and learning how to use different tools and manufacturing processes. I am especially "
+            "driven by the practical side of design—shaping ideas and watching them turn into real "
+            "objects through hands-on experimentation."
+        ),
+        "about_label": "03 / ABOUT ME",
+        "about_paragraphs": [
+            "Hi, I'm Lucía Vidal Colmenero, a Product Design student at Elisava University. I understand design as a tool to observe, question, and transform our surroundings.",
+            "I am particularly drawn to its human and social dimension, as well as exploring new possibilities through research, creativity, and experimentation. I aim to develop functional solutions that respond to real needs and create meaningful value.",
+            "I enjoy hands-on making and material experimentation, combining craft techniques with digital tools to shape and materialize ideas. I care deeply about sustainable design and finding new ways of making, advocating for honest and responsible solutions.",
+            "I want to keep learning and growing in projects where creativity and technical rigor go hand in hand, helping generate a positive impact on people and the environment."
+        ],
+        "tools_title": "Digital tools",
+        "contact_label": "04 / CONTACT",
+        "contact_title": "Contact me.",
+        "contact_subtitle": "Open to new projects, collaborations, and professional opportunities.",
+        "back_to_top": "TOP ↑",
+    },
+}
+
+TOOLS = ["AutoCAD", "Fusion", "Rhino", "Blender", "InDesign"]
+
+CONTACT_LINKS = [
+    {
+        "num": "01",
+        "platform": "Gmail",
+        "label": "luciavidcol@gmail.com",
+        "url": "mailto:luciavidcol@gmail.com",
+    },
+    {
+        "num": "02",
+        "platform": "LinkedIn",
+        "label": "Lucía Vidal Colmenero",
+        "url": "https://www.linkedin.com",
+    },
+]
+
+PROJECTS = [
+    {
+        "id": "p01",
+        "num": "[01]",
+        "year": "2024",
+        "title": "PROYECTO 01",
+        "category": {"CA": "DISSENY DE PRODUCTE", "ES": "DISEÑO DE PRODUCTO", "EN": "PRODUCT DESIGN"},
+        "description": {
+            "CA": "Descripció breu del projecte 01.",
+            "ES": "Descripción breve del proyecto 01.",
+            "EN": "Brief description of project 01.",
+        },
+        "cover": "assets/projects/p01_cover.jpg",
+        "gallery": ["assets/projects/p01_1.jpg", "assets/projects/p01_2.jpg"],
+    },
+    {
+        "id": "p02",
+        "num": "[02]",
+        "year": "2025",
+        "title": "PROYECTO 02",
+        "category": {"CA": "PROJECTE I", "ES": "PROYECTO I", "EN": "PROJECT I"},
+        "description": {
+            "CA": "Descripció breu del projecte 02.",
+            "ES": "Descripción breve del proyecto 02.",
+            "EN": "Brief description of project 02.",
+        },
+        "cover": "assets/projects/p02_cover.jpg",
+        "gallery": ["assets/projects/p02_1.jpg", "assets/projects/p02_2.jpg"],
+    },
+    {
+        "id": "p03",
+        "num": "[03]",
+        "year": "2025",
+        "title": "PROYECTO 03",
+        "category": {"CA": "PROJECTE II", "ES": "PROYECTO II", "EN": "PROJECT II"},
+        "description": {
+            "CA": "Descripció breu del projecte 03.",
+            "ES": "Descripción breve del proyecto 03.",
+            "EN": "Brief description of project 03.",
+        },
+        "cover": "assets/projects/p03_cover.jpg",
+        "gallery": ["assets/projects/p03_1.jpg", "assets/projects/p03_2.jpg"],
+    },
+    {
+        "id": "p04",
+        "num": "[04]",
+        "year": "2025",
+        "title": "PROYECTO 04",
+        "category": {"CA": "DISSENY DE PRODUCTE", "ES": "DISEÑO DE PRODUCTO", "EN": "PRODUCT DESIGN"},
+        "description": {
+            "CA": "Descripció breu del projecte 04.",
+            "ES": "Descripción breve del proyecto 04.",
+            "EN": "Brief description of project 04.",
+        },
+        "cover": "assets/projects/p04_cover.jpg",
+        "gallery": ["assets/projects/p04_1.jpg", "assets/projects/p04_2.jpg"],
+    },
+    {
+        "id": "p05",
+        "num": "[05]",
+        "year": "2025",
+        "title": "PROYECTO 05",
+        "category": {"CA": "MATERIALS I FORMA", "ES": "MATERIALES Y FORMA", "EN": "MATERIALS & FORM"},
+        "description": {
+            "CA": "Descripció breu del projecte 05.",
+            "ES": "Descripción breve del proyecto 05.",
+            "EN": "Brief description of project 05.",
+        },
+        "cover": "assets/projects/p05_cover.jpg",
+        "gallery": ["assets/projects/p05_1.jpg", "assets/projects/p05_2.jpg"],
+    },
+    {
+        "id": "p06",
+        "num": "[06]",
+        "year": "2026",
+        "title": "PROYECTO 06",
+        "category": {"CA": "TREBALL PERSONAL", "ES": "TRABAJO PERSONAL", "EN": "PERSONAL WORK"},
+        "description": {
+            "CA": "Descripció breu del projecte 06.",
+            "ES": "Descripción breve del proyecto 06.",
+            "EN": "Brief description of project 06.",
+        },
+        "cover": "assets/projects/p06_cover.jpg",
+        "gallery": ["assets/projects/p06_1.jpg", "assets/projects/p06_2.jpg"],
+    },
+    {
+        "id": "p07",
+        "num": "[07]",
+        "year": "2026",
+        "title": "PROYECTO 07",
+        "category": {"CA": "DISSENY SOSTENIBLE", "ES": "DISEÑO SOSTENIBLE", "EN": "SUSTAINABLE DESIGN"},
+        "description": {
+            "CA": "Descripció breu del projecte 07.",
+            "ES": "Descripción breve del proyecto 07.",
+            "EN": "Brief description of project 07.",
+        },
+        "cover": "assets/projects/p07_cover.jpg",
+        "gallery": ["assets/projects/p07_1.jpg", "assets/projects/p07_2.jpg"],
+    },
+]
+
+MANUAL_PHOTOS = [
+    "assets/manual/manual_1.jpg",
+    "assets/manual/manual_2.jpg",
+    "assets/manual/manual_3.jpg",
+]
+
+ABOUT_PHOTO = "assets/about/lucia_portrait.jpg"
