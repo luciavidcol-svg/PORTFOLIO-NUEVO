@@ -250,7 +250,7 @@ PROJECTS = [
         },
         "cover": "assets/projects/branc_04_cover.jpeg",
         "gallery": [
-            "assets/projects/branc_04_1.jpeg",
+            "assets/projects/branc_04_1.PNG",
             "assets/projects/branc_04_2.jpeg",
         ],
     },
@@ -324,11 +324,11 @@ PROJECTS = [
                 "fabrication."
             ),
         },
-        "cover": "assets/projects/nani_06_cover.jpg",
+        "cover": "assets/projects/nani_06_cover.JPG",
         "gallery": [
-            "assets/projects/nani_06_1.jpg",
-            "assets/projects/nani_06_2.jpg",
-            "assets/projects/nani_06_3.jpg",
+            "assets/projects/nani_06_1.JPG",
+            "assets/projects/nani_06_2.JPG",
+            "assets/projects/nani_06_3.JPG",
         ],
     },
     {
