@@ -179,11 +179,11 @@ PROJECTS = [
                 "daily routines, turning sun prevention into a natural habit."
             ),
         },
-        "cover": "assets/projects/soley_02_cover.jpg",
+        "cover": "assets/projects/soley_02_cover.jpeg",
         "gallery": [
-            "assets/projects/soley_02_1.jpg",
-            "assets/projects/soley_02_2.jpg",
-            "assets/projects/soley_02_3.jpg",
+            "assets/projects/soley_02_1.jpeg",
+            "assets/projects/soley_02_2.jpeg",
+            "assets/projects/soley_02_3.jpeg",
         ],
     },
     {
