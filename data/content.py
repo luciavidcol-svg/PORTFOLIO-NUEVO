@@ -295,18 +295,41 @@ PROJECTS = [
         ],
     },
     {
-        "id": "p06",
+        "id": "nani",
         "num": "[06]",
-        "year": "2026",
-        "title": "PROYECTO 06",
-        "category": {"CA": "TREBALL PERSONAL", "ES": "TRABAJO PERSONAL", "EN": "PERSONAL WORK"},
-        "description": {
-            "CA": "Descripció breu del projecte 06.",
-            "ES": "Descripción breve del proyecto 06.",
-            "EN": "Brief description of project 06.",
+        "year": "2024",
+        "title": "NANI",
+        "category": {
+            "CA": "TREBALL PERSONAL",
+            "ES": "TRABAJO PERSONAL",
+            "EN": "PERSONAL WORK",
         },
-        "cover": "assets/projects/p06_cover.jpg",
-        "gallery": ["assets/projects/p06_1.jpg", "assets/projects/p06_2.jpg"],
+        "description": {
+            "CA": (
+                "Disseny d'una butaca personalitzada per a la meva àvia, partint de les "
+                "seves necessitats físiques, ergonòmiques i hàbits quotidians. "
+                "Desenvolupament d'una peça de mobiliari en fusta des de la "
+                "conceptualització fins a la seva fabricació."
+            ),
+            "ES": (
+                "Diseño de un sillón personalizado para mi abuela, partiendo de sus "
+                "necesidades físicas, ergonómicas y hábitos cotidianos. Desarrollo de "
+                "una pieza de mobiliario en madera desde la conceptualización hasta su "
+                "fabricación."
+            ),
+            "EN": (
+                "Design of a personalized armchair for my grandmother, based on her "
+                "physical and ergonomic needs as well as her daily routines. "
+                "Development of a wooden furniture piece from conceptualization to "
+                "fabrication."
+            ),
+        },
+        "cover": "assets/projects/nani_06_cover.jpg",
+        "gallery": [
+            "assets/projects/nani_06_1.jpg",
+            "assets/projects/nani_06_2.jpg",
+            "assets/projects/nani_06_3.jpg",
+        ],
     },
     {
         "id": "p07",
