@@ -53,7 +53,7 @@ CONTENT = {
             "Hola, soy Lucía Vidal Colmenero, estudiante de diseño de producto de la Universidad de Elisava. Entiendo el diseño como una herramienta para observar, cuestionar y transformar nuestro entorno.",
             "Me interesa especialmente su dimensión humana y social, así como explorar nuevas posibilidades a través de la investigación, la creatividad y la experimentación. Busco desarrollar soluciones funcionales que respondan a necesidades reales y aporten valor.",
             "Disfruto del trabajo manual y de la experimentación con materiales, combinando técnicas artesanales y herramientas digitales para dar forma a las ideas y materializarlas. Me interesa especialmente el diseño sostenible y la búsqueda de nuevas maneras de hacer, apostando por soluciones honestas y responsables.",
-            "Quiero seguir aprendiendo y desarrollándome en proyectos donde la creatividad y el rigor técnico vayan de la mà, contribuyendo a generar un impacto positivo en las personas y en el entorno."
+            "Quiero seguir aprendiendo y desarrollándome en proyectos donde la creatividad y el rigor técnico vayan de la mano, contribuyendo a generar un impacto positivo en las personas y en el entorno."
         ],
         "tools_title": "Herramientas digitales",
         "contact_label": "04 / CONTACTO",
@@ -250,23 +250,49 @@ PROJECTS = [
         },
         "cover": "assets/projects/branc_04_cover.jpeg",
         "gallery": [
-            "assets/projects/branc_04_1.png",
+            "assets/projects/branc_04_1.jpeg",
             "assets/projects/branc_04_2.jpeg",
         ],
     },
     {
-        "id": "p05",
+        "id": "materia",
         "num": "[05]",
-        "year": "2025",
-        "title": "PROYECTO 05",
-        "category": {"CA": "MATERIALS I FORMA", "ES": "MATERIALES Y FORMA", "EN": "MATERIALS & FORM"},
-        "description": {
-            "CA": "Descripció breu del projecte 05.",
-            "ES": "Descripción breve del proyecto 05.",
-            "EN": "Brief description of project 05.",
+        "year": "2026",
+        "title": "MATERIA",
+        "category": {
+            "CA": "PROCESSOS INDUSTRIALS I FABRICACIÓ DIGITAL",
+            "ES": "PROCESOS INDUSTRIALES Y FABRICACIÓN DIGITAL",
+            "EN": "INDUSTRIAL PROCESSES & DIGITAL FABRICATION",
         },
-        "cover": "assets/projects/p05_cover.jpg",
-        "gallery": ["assets/projects/p05_1.jpg", "assets/projects/p05_2.jpg"],
+        "description": {
+            "CA": (
+                "Desenvolupament i experimentació amb motlles de silicona, termoconformat "
+                "i biomaterials, combinant fibres, càrregues i aglutinants mitjançant "
+                "tècniques digitals i artesanals per crear peces i explorar noves "
+                "possibilitats de disseny."
+            ),
+            "ES": (
+                "Desarrollo y experimentación con moldes de silicona, termoconformado "
+                "y biomateriales, combinando fibras, cargas y aglutinantes mediante "
+                "técnicas digitales y artesanales para crear piezas y explorar nuevas "
+                "posibilidades de diseño."
+            ),
+            "EN": (
+                "Development and experimentation with silicone molds, thermoforming, "
+                "and biomaterials, combining fibers, fillers, and binders through digital "
+                "and craft techniques to create pieces and explore new design possibilities."
+            ),
+        },
+        "cover": "assets/projects/materia_05_cover.png",
+        "gallery": [
+            "assets/projects/materia_05_1.png",
+            "assets/projects/materia_05_2.png",
+            "assets/projects/materia_05_3.png",
+            "assets/projects/materia_05_4.png",
+            "assets/projects/materia_05_5.png",
+            "assets/projects/materia_05_6.png",
+            "assets/projects/materia_05_7.png",
+        ],
     },
     {
         "id": "p06",
