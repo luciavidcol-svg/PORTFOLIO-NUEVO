@@ -53,7 +53,7 @@ CONTENT = {
             "Hola, soy Lucía Vidal Colmenero, estudiante de diseño de producto de la Universidad de Elisava. Entiendo el diseño como una herramienta para observar, cuestionar y transformar nuestro entorno.",
             "Me interesa especialmente su dimensión humana y social, así como explorar nuevas posibilidades a través de la investigación, la creatividad y la experimentación. Busco desarrollar soluciones funcionales que respondan a necesidades reales y aporten valor.",
             "Disfruto del trabajo manual y de la experimentación con materiales, combinando técnicas artesanales y herramientas digitales para dar forma a las ideas y materializarlas. Me interesa especialmente el diseño sostenible y la búsqueda de nuevas maneras de hacer, apostando por soluciones honestas y responsables.",
-            "Quiero seguir aprendiendo y desarrollándome en proyectos donde la creatividad y el rigor técnico vayan de la mano, contribuyendo a generar un impacto positivo en las personas y en el entorno."
+            "Quiero seguir aprendiendo y desarrollándome en proyectos donde la creatividad y el rigor técnico vayan de la mà, contribuyendo a generar un impacto positivo en las personas y en el entorno."
         ],
         "tools_title": "Herramientas digitales",
         "contact_label": "04 / CONTACTO",
@@ -222,18 +222,37 @@ PROJECTS = [
         ],
     },
     {
-        "id": "p04",
+        "id": "branc",
         "num": "[04]",
-        "year": "2025",
-        "title": "PROYECTO 04",
-        "category": {"CA": "DISSENY DE PRODUCTE", "ES": "DISEÑO DE PRODUCTO", "EN": "PRODUCT DESIGN"},
-        "description": {
-            "CA": "Descripció breu del projecte 04.",
-            "ES": "Descripción breve del proyecto 04.",
-            "EN": "Brief description of project 04.",
+        "year": "2024",
+        "title": "BRANC",
+        "category": {
+            "CA": "PROJECTE TRANSVERSAL",
+            "ES": "PROYECTO TRANSVERSAL",
+            "EN": "TRANSVERSAL PROJECT",
         },
-        "cover": "assets/projects/p04_cover.jpg",
-        "gallery": ["assets/projects/p04_1.jpg", "assets/projects/p04_2.jpg"],
+        "description": {
+            "CA": (
+                "El projecte busca intervenir en l'espai públic del Pati de les Dones "
+                "per combatre els efectes de la calor extrema, millorant el confort "
+                "ambiental i convertint-lo en un espai més habitable i sostenible."
+            ),
+            "ES": (
+                "El proyecto busca intervenir en el espacio público del Pati de les Dones "
+                "para combatir los efectos del calor extremo, mejorando el confort "
+                "ambiental y convirtiéndolo en un espacio más habitable y sostenible."
+            ),
+            "EN": (
+                "The project intervenes in the public space of the Pati de les Dones to "
+                "combat the effects of extreme heat, improving environmental comfort and "
+                "turning it into a more livable and sustainable space."
+            ),
+        },
+        "cover": "assets/projects/branc_04_cover.jpeg",
+        "gallery": [
+            "assets/projects/branc_04_1.jpng",
+            "assets/projects/branc_04_2.jpeg",
+        ],
     },
     {
         "id": "p05",
