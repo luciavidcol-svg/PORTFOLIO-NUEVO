@@ -53,7 +53,7 @@ CONTENT = {
             "Hola, soy Lucía Vidal Colmenero, estudiante de diseño de producto de la Universidad de Elisava. Entiendo el diseño como una herramienta para observar, cuestionar y transformar nuestro entorno.",
             "Me interesa especialmente su dimensión humana y social, así como explorar nuevas posibilidades a través de la investigación, la creatividad y la experimentación. Busco desarrollar soluciones funcionales que respondan a necesidades reales y aporten valor.",
             "Disfruto del trabajo manual y de la experimentación con materiales, combinando técnicas artesanales y herramientas digitales para dar forma a las ideas y materializarlas. Me interesa especialmente el diseño sostenible y la búsqueda de nuevas maneras de hacer, apostando por soluciones honestas y responsables.",
-            "Quiero seguir aprendiendo y desarrollándome en proyectos donde la creatividad y el rigor técnico vayan de la mà, contribuyendo a generar un impacto positivo en las personas y en el entorno."
+            "Quiero seguir aprendiendo y desarrollándome en proyectos donde la creatividad y el rigor técnico vayan de la mano, contribuyendo a generar un impacto positivo en las personas y en el entorno."
         ],
         "tools_title": "Herramientas digitales",
         "contact_label": "04 / CONTACTO",
@@ -361,16 +361,16 @@ PROJECTS = [
         "cover": "assets/projects/trofeo_07_cover.png",
         "gallery": [
             "assets/projects/trofeo_07_1.png",
-            "assets/projects/trofeo_07_2.JPG",
+            "assets/projects/trofeo_07_2.png",
             "assets/projects/trofeo_07_3.png",
         ],
     },
 ]
 
 MANUAL_PHOTOS = [
-    "assets/manual/manual_1.jpg",
-    "assets/manual/manual_2.jpg",
-    "assets/manual/manual_3.jpg",
+    "assets/manual/manual_1.JPEG",
+    "assets/manual/manual_2.JPG",
+    "assets/manual/manual_3.JPG",
 ]
 
 ABOUT_PHOTO = "assets/about/lucia_portrait.jpg"
