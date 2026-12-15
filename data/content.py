@@ -373,4 +373,4 @@ MANUAL_PHOTOS = [
     "assets/manual/manual_3.JPG",
 ]
 
-ABOUT_PHOTO = "assets/about/lucia_portrait.jpg"
+ABOUT_PHOTO = "assets/about/lucia_portrait.PNG"
