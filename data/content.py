@@ -371,6 +371,8 @@ MANUAL_PHOTOS = [
     "assets/manual/manual_1.jpeg",
     "assets/manual/manual_2.JPG",
     "assets/manual/manual_3.JPG",
+    "assets/manual/manual_4.jpeg",
+    "assets/manual/manual_5.PNG",
 ]
 
 ABOUT_PHOTO = "assets/about/lucia_portrait.png"
