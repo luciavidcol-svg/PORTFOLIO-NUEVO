@@ -187,18 +187,39 @@ PROJECTS = [
         ],
     },
     {
-        "id": "p03",
+        "id": "residuo",
         "num": "[03]",
-        "year": "2025",
-        "title": "PROYECTO 03",
-        "category": {"CA": "PROJECTE II", "ES": "PROYECTO II", "EN": "PROJECT II"},
-        "description": {
-            "CA": "Descripció breu del projecte 03.",
-            "ES": "Descripción breve del proyecto 03.",
-            "EN": "Brief description of project 03.",
+        "year": "2026",
+        "title": "DEL RESIDUO AL OBJETO",
+        "category": {
+            "CA": "IDENTITAT PERSONAL",
+            "ES": "IDENTIDAD PERSONAL",
+            "EN": "PERSONAL IDENTITY",
         },
-        "cover": "assets/projects/p03_cover.jpg",
-        "gallery": ["assets/projects/p03_1.jpg", "assets/projects/p03_2.jpg"],
+        "description": {
+            "CA": (
+                "Transformació d'una ampolla de plàstic rebutjada en un gerro mitjançant "
+                "processos de tall i aplicació de calor, explorant noves formes i "
+                "possibilitats estètiques per donar una segona vida al material."
+            ),
+            "ES": (
+                "Transformación de una botella de plástico desechada en un jarrón mediante "
+                "procesos de corte y aplicación de calor, explorando nuevas formas y "
+                "posibilidades estéticas para dar una segunda vida al material."
+            ),
+            "EN": (
+                "Transformation of a discarded plastic bottle into a vase through cutting "
+                "and heat application processes, exploring new forms and aesthetic "
+                "possibilities to give the material a second life."
+            ),
+        },
+        "cover": "assets/projects/residuo_03_cover.png",
+        "gallery": [
+            "assets/projects/residuo_03_1.png",
+            "assets/projects/residuo_03_2.png",
+            "assets/projects/residuo_03_3.png",
+            "assets/projects/residuo_03_4.png",
+        ],
     },
     {
         "id": "p04",
