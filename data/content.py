@@ -145,12 +145,12 @@ PROJECTS = [
                 "comfortably from one place to another."
             ),
         },
-        "cover": "assets/projects/tramunt_01_cover.png",
-        "gallery": [
-            "assets/projects/tramunt_01_1.png",
-            "assets/projects/tramunt_01_2.png",
-            "assets/projects/tramunt_01_3.png",
-        ],
+        "cover": "assets/projects/tramunt_01_cover.png.png",
+     "gallery": [
+         "assets/projects/tramunt_01_1.png.png",
+         "assets/projects/tramunt_01_2.png.png",
+         "assets/projects/tramunt_01_3.png.png",
+     ],
     },
     {
         "id": "p02",
