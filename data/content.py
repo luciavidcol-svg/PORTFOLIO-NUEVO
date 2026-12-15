@@ -53,7 +53,7 @@ CONTENT = {
             "Hola, soy Lucía Vidal Colmenero, estudiante de diseño de producto de la Universidad de Elisava. Entiendo el diseño como una herramienta para observar, cuestionar y transformar nuestro entorno.",
             "Me interesa especialmente su dimensión humana y social, así como explorar nuevas posibilidades a través de la investigación, la creatividad y la experimentación. Busco desarrollar soluciones funcionales que respondan a necesidades reales y aporten valor.",
             "Disfruto del trabajo manual y de la experimentación con materiales, combinando técnicas artesanales y herramientas digitales para dar forma a las ideas y materializarlas. Me interesa especialmente el diseño sostenible y la búsqueda de nuevas maneras de hacer, apostando por soluciones honestas y responsables.",
-            "Quiero seguir aprendiendo y desarrollándome en proyectos donde la creatividad y el rigor técnico vayan de la mano, contribuyendo a generar un impacto positivo en las personas y en el entorno."
+            "Quiero seguir aprendiendo y desarrollándome en proyectos donde la creatividad y el rigor técnico vayan de la mà, contribuyendo a generar un impacto positivo en las personas y en el entorno."
         ],
         "tools_title": "Herramientas digitales",
         "contact_label": "04 / CONTACTO",
@@ -324,26 +324,46 @@ PROJECTS = [
                 "fabrication."
             ),
         },
-        "cover": "assets/projects/nani_06_cover.JPG",
+        "cover": "assets/projects/nani_06_cover.jpg",
         "gallery": [
-            "assets/projects/nani_06_1.JPG",
-            "assets/projects/nani_06_2.JPG",
-            "assets/projects/nani_06_3.JPG",
+            "assets/projects/nani_06_1.jpg",
+            "assets/projects/nani_06_2.jpg",
+            "assets/projects/nani_06_3.jpg",
         ],
     },
     {
-        "id": "p07",
+        "id": "trofeo_catalunya_impacta",
         "num": "[07]",
         "year": "2026",
-        "title": "PROYECTO 07",
-        "category": {"CA": "DISSENY SOSTENIBLE", "ES": "DISEÑO SOSTENIBLE", "EN": "SUSTAINABLE DESIGN"},
-        "description": {
-            "CA": "Descripció breu del projecte 07.",
-            "ES": "Descripción breve del proyecto 07.",
-            "EN": "Brief description of project 07.",
+        "title": "TROFEO CATALUNYA IMPACTA",
+        "category": {
+            "CA": "PROCESSOS INDUSTRIALS I FABRICACIÓ DIGITAL",
+            "ES": "PROCESOS INDUSTRIALES Y FABRICACIÓN DIGITAL",
+            "EN": "INDUSTRIAL PROCESSES & DIGITAL FABRICATION",
         },
-        "cover": "assets/projects/p07_cover.jpg",
-        "gallery": ["assets/projects/p07_1.jpg", "assets/projects/p07_2.jpg"],
+        "description": {
+            "CA": (
+                "Disseny d'un trofeu per a cada sector (primari, secundari i serveis) "
+                "amb l'objectiu de materialitzar els conceptes i la identitat de "
+                "l'empresa en una peça física."
+            ),
+            "ES": (
+                "Diseño de un trofeo para cada sector (primario, secundario y servicios) "
+                "con el objetivo de materializar los conceptos y la identidad de la "
+                "empresa en una pieza física."
+            ),
+            "EN": (
+                "Design of a trophy for each sector (primary, secondary, and services) "
+                "aiming to materialize the company's concepts and identity into a "
+                "physical piece."
+            ),
+        },
+        "cover": "assets/projects/trofeo_07_cover.png",
+        "gallery": [
+            "assets/projects/trofeo_07_1.png",
+            "assets/projects/trofeo_07_2.JPG",
+            "assets/projects/trofeo_07_3.png",
+        ],
     },
 ]
 
