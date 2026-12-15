@@ -361,7 +361,7 @@ PROJECTS = [
         "cover": "assets/projects/trofeo_07_cover.png",
         "gallery": [
             "assets/projects/trofeo_07_1.png",
-            "assets/projects/trofeo_07_2.png",
+            "assets/projects/trofeo_07_2.JPG",
             "assets/projects/trofeo_07_3.png",
         ],
     },
