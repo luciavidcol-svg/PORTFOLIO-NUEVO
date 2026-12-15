@@ -250,7 +250,7 @@ PROJECTS = [
         },
         "cover": "assets/projects/branc_04_cover.jpeg",
         "gallery": [
-            "assets/projects/branc_04_1.jpng",
+            "assets/projects/branc_04_1.png",
             "assets/projects/branc_04_2.jpeg",
         ],
     },
