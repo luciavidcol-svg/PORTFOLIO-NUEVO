@@ -53,7 +53,7 @@ CONTENT = {
             "Hola, soy Lucía Vidal Colmenero, estudiante de diseño de producto de la Universidad de Elisava. Entiendo el diseño como una herramienta para observar, cuestionar y transformar nuestro entorno.",
             "Me interesa especialmente su dimensión humana y social, así como explorar nuevas posibilidades a través de la investigación, la creatividad y la experimentación. Busco desarrollar soluciones funcionales que respondan a necesidades reales y aporten valor.",
             "Disfruto del trabajo manual y de la experimentación con materiales, combinando técnicas artesanales y herramientas digitales para dar forma a las ideas y materializarlas. Me interesa especialmente el diseño sostenible y la búsqueda de nuevas maneras de hacer, apostando por soluciones honestas y responsables.",
-            "Quiero seguir aprendiendo y desarrollándome en proyectos donde la creatividad y el rigor técnico vayan de la mano, contribuyendo a generar un impacto positivo en las personas y en el entorno."
+            "Quiero seguir aprendiendo y desarrollándome en proyectos donde la creatividad y el rigor técnico vayan de la mà, contribuyendo a generar un impacto positivo en las personas y en el entorno."
         ],
         "tools_title": "Herramientas digitales",
         "contact_label": "04 / CONTACTO",
@@ -113,18 +113,44 @@ CONTACT_LINKS = [
 
 PROJECTS = [
     {
-        "id": "p01",
+        "id": "tramunt",
         "num": "[01]",
-        "year": "2024",
-        "title": "PROYECTO 01",
-        "category": {"CA": "DISSENY DE PRODUCTE", "ES": "DISEÑO DE PRODUCTO", "EN": "PRODUCT DESIGN"},
-        "description": {
-            "CA": "Descripció breu del projecte 01.",
-            "ES": "Descripción breve del proyecto 01.",
-            "EN": "Brief description of project 01.",
+        "year": "2025",
+        "title": "TRAMUNT",
+        "category": {
+            "CA": "FONAMENTS DEL DISSENY I PROJECTE",
+            "ES": "FUNDAMENTOS DEL DISEÑO Y PROYECTO",
+            "EN": "DESIGN & PROJECT FUNDAMENTALS",
         },
-        "cover": "assets/projects/p01_cover.jpg",
-        "gallery": ["assets/projects/p01_1.jpg", "assets/projects/p01_2.jpg"],
+        "description": {
+            "CA": (
+                "El projecte consisteix a dissenyar una tauleta auxiliar nòmada i contemporània "
+                "per a Kave Home. Per això, la proposta respon a aquestes necessitats mitjançant "
+                "una peça versàtil i adaptable a diferents espais i situacions, que permet "
+                "asseure's, recolzar objectes i emmagatzemar-los. La seva estructura lleugera "
+                "facilita el transport i permet traslladar-la còmodament d'un lloc a un altre."
+            ),
+            "ES": (
+                "El proyecto consiste en diseñar una mesita auxiliar nómada y contemporánea "
+                "para Kave Home. Por ello, la propuesta responde a estas necesidades mediante "
+                "una pieza versátil y adaptable a diferentes espacios y situaciones, que permite "
+                "sentarse, apoyar objetos y almacenarlos. Su estructura ligera facilita el "
+                "transporte y permite trasladarla cómodamente de un lugar a otro."
+            ),
+            "EN": (
+                "The project consists of designing a nomadic, contemporary side table for "
+                "Kave Home. To meet these needs, the proposal offers a versatile piece adaptable "
+                "to different spaces and situations, allowing users to sit, rest objects, and "
+                "store items. Its lightweight structure makes transport easy so it can be moved "
+                "comfortably from one place to another."
+            ),
+        },
+        "cover": "assets/projects/tramunt_01_cover.png",
+        "gallery": [
+            "assets/projects/tramunt_01_1.png",
+            "assets/projects/tramunt_01_2.png",
+            "assets/projects/tramunt_01_3.png",
+        ],
     },
     {
         "id": "p02",
