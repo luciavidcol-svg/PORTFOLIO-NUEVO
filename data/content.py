@@ -53,7 +53,7 @@ CONTENT = {
             "Hola, soy Lucía Vidal Colmenero, estudiante de diseño de producto de la Universidad de Elisava. Entiendo el diseño como una herramienta para observar, cuestionar y transformar nuestro entorno.",
             "Me interesa especialmente su dimensión humana y social, así como explorar nuevas posibilidades a través de la investigación, la creatividad y la experimentación. Busco desarrollar soluciones funcionales que respondan a necesidades reales y aporten valor.",
             "Disfruto del trabajo manual y de la experimentación con materiales, combinando técnicas artesanales y herramientas digitales para dar forma a las ideas y materializarlas. Me interesa especialmente el diseño sostenible y la búsqueda de nuevas maneras de hacer, apostando por soluciones honestas y responsables.",
-            "Quiero seguir aprendiendo y desarrollándome en proyectos donde la creatividad y el rigor técnico vayan de la mà, contribuyendo a generar un impacto positivo en las personas y en el entorno."
+            "Quiero seguir aprendiendo y desarrollándome en proyectos donde la creatividad y el rigor técnico vayan de la mano, contribuyendo a generar un impacto positivo en las personas y en el entorno."
         ],
         "tools_title": "Herramientas digitales",
         "contact_label": "04 / CONTACTO",
@@ -146,25 +146,45 @@ PROJECTS = [
             ),
         },
         "cover": "assets/projects/tramunt_01_cover.png.png",
-     "gallery": [
-         "assets/projects/tramunt_01_1.png.png",
-         "assets/projects/tramunt_01_2.png.png",
-         "assets/projects/tramunt_01_3.png.png",
-     ],
+        "gallery": [
+            "assets/projects/tramunt_01_1.png.png",
+            "assets/projects/tramunt_01_2.png.png",
+            "assets/projects/tramunt_01_3.png.png",
+        ],
     },
     {
-        "id": "p02",
+        "id": "soley",
         "num": "[02]",
         "year": "2025",
-        "title": "PROYECTO 02",
-        "category": {"CA": "PROJECTE I", "ES": "PROYECTO I", "EN": "PROJECT I"},
-        "description": {
-            "CA": "Descripció breu del projecte 02.",
-            "ES": "Descripción breve del proyecto 02.",
-            "EN": "Brief description of project 02.",
+        "title": "SOLEY",
+        "category": {
+            "CA": "PROJECTE I",
+            "ES": "PROYECTO I",
+            "EN": "PROJECT I",
         },
-        "cover": "assets/projects/p02_cover.jpg",
-        "gallery": ["assets/projects/p02_1.jpg", "assets/projects/p02_2.jpg"],
+        "description": {
+            "CA": (
+                "La radiació UV és invisible però perillosa. L'objectiu és prevenir i "
+                "protegir mitjançant dos dispositius accessibles, propers i fàcils d'integrar "
+                "en la rutina diària, convertint la prevenció en un hàbit natural."
+            ),
+            "ES": (
+                "La radiación UV es invisible pero peligrosa. El objetivo es prevenir y "
+                "proteger mediante dos dispositivos accesibles, cercanos y fáciles de integrar "
+                "en la rutina diaria, convirtiendo la prevención en un hábito natural."
+            ),
+            "EN": (
+                "UV radiation is invisible yet hazardous. The goal is to prevent and "
+                "protect through two accessible, everyday devices that fit naturally into "
+                "daily routines, turning sun prevention into a natural habit."
+            ),
+        },
+        "cover": "assets/projects/soley_02_cover.jpg",
+        "gallery": [
+            "assets/projects/soley_02_1.jpg",
+            "assets/projects/soley_02_2.jpg",
+            "assets/projects/soley_02_3.jpg",
+        ],
     },
     {
         "id": "p03",
