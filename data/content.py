@@ -250,7 +250,7 @@ PROJECTS = [
         },
         "cover": "assets/projects/branc_04_cover.jpeg",
         "gallery": [
-            "assets/projects/branc_04_1.PNG",
+            "assets/projects/branc_04_1.png",
             "assets/projects/branc_04_2.jpeg",
         ],
     },
@@ -368,9 +368,9 @@ PROJECTS = [
 ]
 
 MANUAL_PHOTOS = [
-    "assets/manual/manual_1.JPEG",
-    "assets/manual/manual_2.JPG",
-    "assets/manual/manual_3.JPG",
+    "assets/manual/manual_1.jpeg",
+    "assets/manual/manual_2.jpg",
+    "assets/manual/manual_3.jpg",
 ]
 
 ABOUT_PHOTO = "assets/about/lucia_portrait.jpg"
