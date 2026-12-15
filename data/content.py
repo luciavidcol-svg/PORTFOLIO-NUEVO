@@ -369,8 +369,8 @@ PROJECTS = [
 
 MANUAL_PHOTOS = [
     "assets/manual/manual_1.jpeg",
-    "assets/manual/manual_2.jpg",
-    "assets/manual/manual_3.jpg",
+    "assets/manual/manual_2.JPG",
+    "assets/manual/manual_3.JPG",
 ]
 
 ABOUT_PHOTO = "assets/about/lucia_portrait.jpg"
