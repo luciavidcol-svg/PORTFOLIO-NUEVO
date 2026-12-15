@@ -155,7 +155,7 @@ PROJECTS = [
     {
         "id": "soley",
         "num": "[02]",
-        "year": "2025",
+        "year": "2026",
         "title": "SOLEY",
         "category": {
             "CA": "PROJECTE I",
