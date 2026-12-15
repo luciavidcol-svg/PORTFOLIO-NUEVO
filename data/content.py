@@ -324,11 +324,11 @@ PROJECTS = [
                 "fabrication."
             ),
         },
-        "cover": "assets/projects/nani_06_cover.jpg",
+        "cover": "assets/projects/nani_06_cover.JPG",
         "gallery": [
-            "assets/projects/nani_06_1.jpg",
-            "assets/projects/nani_06_2.jpg",
-            "assets/projects/nani_06_3.jpg",
+            "assets/projects/nani_06_1.JPG",
+            "assets/projects/nani_06_2.JPG",
+            "assets/projects/nani_06_3.JPG",
         ],
     },
     {
